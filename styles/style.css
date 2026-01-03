@@ -1,0 +1,44 @@
+body {
+    background-color:rgb(82, 80, 80);
+}
+
+.intro {
+ background-color:aliceblue;
+ border:3px solid black;
+ box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+}
+
+.fuerte1{
+    font-weight:bold;
+}
+
+.dfont{
+  font-family: "Jersey 20", sans-serif;
+ 
+}
+
+.ifont{
+      font-family: "Wallpoet", sans-serif;
+}
+
+p {
+    font-size:25px;
+}
+
+
+.botondis {
+    border-radius:9px;
+    margin-top:40px;
+padding-left: 6px;
+padding-right:6px;
+ height:min-content;
+ width:20px;
+    color:white;
+background: linear-gradient(179deg, rgba(99, 93, 93, 1) 19%, rgb(44, 43, 43) 100%);
+border:2px solid #2C2B2B;
+box-shadow: 13px 8px 5px 0px rgba(0,0,0,1);
+
+
+
+
+}
