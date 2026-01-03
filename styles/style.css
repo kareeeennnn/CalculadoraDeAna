@@ -32,13 +32,45 @@ p {
 padding-left: 6px;
 padding-right:6px;
  height:min-content;
- width:20px;
+ width:60px;
     color:white;
 background: linear-gradient(179deg, rgba(99, 93, 93, 1) 19%, rgb(44, 43, 43) 100%);
-border:2px solid #2C2B2B;
-box-shadow: 13px 8px 5px 0px rgba(0,0,0,1);
+border:2px ridge #2C2B2B;
+box-shadow: 3px 4px 5px 0px rgba(0,0,0,1);
+}
 
 
+.botonacdis {
+
+border-radius:9px;
+    margin-top:13px;
+padding-left: 3px;
+padding-right:3px;
+
+ height:fit-content;
+ width:80px;
+    color:white;
+background: linear-gradient(179deg, rgb(16, 134, 32) 19%, rgb(35, 164, 78) 100%);
+border:2px ridge #25712c;
+box-shadow: 3px 4px 5px 0px rgba(0,0,0,1);
 
 
+}
+
+
+.simbol {
+    font-size:43px;
+    padding:0px;
+    margin:-7px;
+}
+
+
+.input {
+    background-color:black;
+    color:WHITE;
+    padding:5px;
+    border-radius:5px;
+}
+.input p {
+    padding:15px;
 }
